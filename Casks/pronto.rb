@@ -1,6 +1,6 @@
 cask "pronto" do
   version "1.0.8"
-  sha256 "f5bb26b76f925ed996b60062aff0a64a97ca2e449eeabf417bafb5c0561b7af2"
+  sha256 "9c5b8d1b76990866606e970354f09506f75067d40fd2b463c216cfa085113f9d"
 
   url "https://github.com/jojoyboy/Pronto/releases/download/v#{version}/Pronto-macOS.zip"
   name "Pronto"
